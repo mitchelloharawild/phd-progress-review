@@ -18,6 +18,16 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "PhD Milestone Presentation Progress Review"
+date: 2025-02-28
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "PhD Milestone Presentation"
+  event-place: "Melbourne, Australia"
+  genre: "Review panel"
+slides-hub:
+  slug: phd-progress-review
+  listed: false
 ---
 
 ## {}
